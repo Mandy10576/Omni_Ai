@@ -1,0 +1,36 @@
+# --- API / backend ---
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.34
+python-dotenv==1.2.4
+pydantic==2.14.4
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9      # PostgreSQL driver (SQLite works without it)
+redis==8.1.0                # optional cache / rate-limit store
+PyJWT==2.15.1
+
+# --- AI ---
+google-genai==3.6.1
+chromadb==1.5.9
+# optional local embeddings on your RTX 3070 (large download, needs PyTorch):
+#   pip install sentence-transformers   and set EMBEDDING_PROVIDER=local
+
+# --- documents / OCR ---
+pypdf==7.1.1
+python-docx==1.2.0
+pypdfium2==5.15.2
+rapidocr-onnxruntime==1.2.3
+pillow==13.0.0
+numpy==2.5.5
+
+# --- agent tools ---
+ddgs==9.16.1
+
+# --- frontend ---
+streamlit==1.67.0
+requests==2.34.2
+pandas==3.1.1
+
+# --- tests ---
+pytest==9.2.0
+httpx==0.28.1

@@ -1,0 +1,6 @@
+# Caddy gets and renews the HTTPS certificate automatically (Let's Encrypt).
+# DOMAIN comes from the environment (set in .env). Streamlit's websockets work through reverse_proxy.
+{$DOMAIN} {
+	encode gzip
+	reverse_proxy frontend:8501
+}

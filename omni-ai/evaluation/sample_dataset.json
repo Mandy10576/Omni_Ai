@@ -1,0 +1,9 @@
+[
+  {"question": "How many days do I have to ask for a refund?", "expected_answer": "30 days from the first purchase.", "relevant_keywords": ["30 days"], "relevant_filenames": ["omniai_handbook.txt"]},
+  {"question": "What does the Business plan cost per user per month?", "expected_answer": "1,299 rupees per user per month.", "relevant_keywords": ["1,299"]},
+  {"question": "What encryption is used for files at rest?", "expected_answer": "AES-256.", "relevant_keywords": ["AES-256"]},
+  {"question": "How fast is Enterprise support response time?", "expected_answer": "1 hour.", "relevant_keywords": ["1-hour", "Enterprise customers get"]},
+  {"question": "Where are the data centres located?", "expected_answer": "Mumbai and Hyderabad.", "relevant_keywords": ["Mumbai", "Hyderabad"]},
+  {"question": "What happens to my data after I cancel?", "expected_answer": "Read-only for 60 days, then permanently deleted.", "relevant_keywords": ["60 days"]},
+  {"question": "Who won the 2022 football world cup?", "expected_answer": "Not in the documents.", "relevant_keywords": ["Argentina"]}
+]

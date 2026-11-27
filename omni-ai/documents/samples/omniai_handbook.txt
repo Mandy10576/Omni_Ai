@@ -1,0 +1,31 @@
+NIMBUS CLOUD - CUSTOMER HANDBOOK (sample document for OmniAI)
+
+1. About Nimbus Cloud
+Nimbus Cloud is a file-storage and collaboration platform founded in 2019 in Pune, India. The company has 240 employees and serves more than 18,000 business customers. The CEO is Aanya Deshmukh and the CTO is Rohan Iyer.
+
+2. Pricing Plans
+Nimbus offers three plans. The Starter plan costs 499 rupees per user per month and includes 100 GB of storage. The Business plan costs 1,299 rupees per user per month and includes 1 TB of storage and priority email support. The Enterprise plan has custom pricing, includes unlimited storage, a dedicated account manager and single sign-on (SSO). Annual billing gives a 15 percent discount on every plan.
+
+3. Refund Policy
+Customers can request a full refund within 30 days of the first purchase. After 30 days, refunds are not available, but the subscription can be cancelled at any time and remains active until the end of the billing period. Refunds are processed within 7 business days to the original payment method. Enterprise contracts follow the terms written in the signed agreement.
+
+4. Customer Support
+Support is available Monday to Saturday from 9:00 AM to 8:00 PM India Standard Time. Starter customers receive email support with a response time of 48 hours. Business customers receive a response within 8 hours. Enterprise customers get a 1-hour response time and a dedicated phone line. Support is closed on national holidays.
+
+5. Security and Compliance
+All files are encrypted at rest using AES-256 and in transit using TLS 1.3. Nimbus Cloud is certified under ISO 27001 and completed its SOC 2 Type II audit in 2023. Data is stored in data centres located in Mumbai and Hyderabad. Two-factor authentication is mandatory for all administrator accounts. Backups run every 6 hours and are retained for 35 days.
+
+6. File Limits
+The maximum size of a single uploaded file is 5 GB on the Starter plan and 50 GB on Business and Enterprise plans. Deleted files stay in the recycle bin for 30 days before they are permanently removed. Version history keeps the last 25 versions of every file.
+
+7. Integrations
+Nimbus integrates with Slack, Microsoft Teams, Google Workspace and Jira. The public REST API allows 1,000 requests per minute per account. API keys can be created only by administrators and should never be shared in public repositories.
+
+8. Account Cancellation
+To cancel, an administrator opens Settings, then Billing, then clicks Cancel Subscription. After cancellation, data remains available in read-only mode for 60 days. After 60 days all data is deleted permanently and cannot be recovered.
+
+9. Service Level Agreement
+Nimbus guarantees 99.9 percent monthly uptime for Business and 99.99 percent for Enterprise customers. If uptime falls below the guarantee, affected customers receive service credits equal to 10 percent of the monthly fee for each 0.1 percent below the target.
+
+10. Mobile Apps
+Nimbus Cloud has apps for Android and iOS. Offline access is available only on the Business and Enterprise plans. The Android app requires Android 9 or newer and the iOS app requires iOS 15 or newer.
